@@ -1,0 +1,17 @@
+{
+  "customers": 300,
+  "average_risk_score": 17.41,
+  "labelled_churn_rate": 0.173,
+  "risk_band_counts": {
+    "High": 10,
+    "Low": 260,
+    "Medium": 30
+  },
+  "customers_by_plan": {
+    "Enterprise": 44,
+    "Growth": 123,
+    "Starter": 133
+  },
+  "estimated_monthly_revenue_at_risk": 1757.05,
+  "note": "Metrics are calculated from the synthetic demo dataset included in this repository."
+}

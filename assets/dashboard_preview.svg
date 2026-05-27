@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#f7fafc"/>
+  <rect x="56" y="48" width="1088" height="579" rx="24" fill="#ffffff" stroke="#d7e1ec"/>
+  <text x="92" y="104" font-family="Arial" font-size="34" font-weight="700" fill="#102236">Customer Insight &amp; Churn Intelligence</text>
+  <text x="92" y="136" font-family="Arial" font-size="17" fill="#587087">Risk scoring, segmentation and retention actions from customer interaction signals.</text>
+  <g font-family="Arial">
+    <rect x="92" y="178" width="225" height="96" rx="14" fill="#eef7ff" stroke="#c7d8ea"/>
+    <text x="116" y="216" font-size="15" fill="#587087">Customers</text>
+    <text x="116" y="252" font-size="34" font-weight="700" fill="#12355b">300</text>
+    <rect x="342" y="178" width="225" height="96" rx="14" fill="#eefaf6" stroke="#cbe8de"/>
+    <text x="366" y="216" font-size="15" fill="#587087">Average Risk</text>
+    <text x="366" y="252" font-size="34" font-weight="700" fill="#1f8a70">17.41</text>
+    <rect x="592" y="178" width="225" height="96" rx="14" fill="#fff8ed" stroke="#ead6b8"/>
+    <text x="616" y="216" font-size="15" fill="#587087">High Risk</text>
+    <text x="616" y="252" font-size="34" font-weight="700" fill="#d9902f">10</text>
+    <rect x="842" y="178" width="225" height="96" rx="14" fill="#fff1f2" stroke="#efcdd1"/>
+    <text x="866" y="216" font-size="15" fill="#587087">Revenue at Risk</text>
+    <text x="866" y="252" font-size="34" font-weight="700" fill="#be123c">£1.8k</text>
+  </g>
+  <rect x="92" y="318" width="480" height="244" rx="18" fill="#fbfdff" stroke="#d7e1ec"/>
+  <text x="124" y="358" font-family="Arial" font-size="21" font-weight="700" fill="#102236">Risk distribution</text>
+  <rect x="136" y="405" width="70" height="116" rx="8" fill="#1f8a70"/>
+  <rect x="246" y="477" width="70" height="44" rx="8" fill="#d9902f"/>
+  <rect x="356" y="509" width="70" height="12" rx="6" fill="#be123c"/>
+  <text x="147" y="545" font-family="Arial" font-size="14" fill="#587087">Low</text>
+  <text x="250" y="545" font-family="Arial" font-size="14" fill="#587087">Medium</text>
+  <text x="366" y="545" font-family="Arial" font-size="14" fill="#587087">High</text>
+  <rect x="622" y="318" width="445" height="244" rx="18" fill="#fbfdff" stroke="#d7e1ec"/>
+  <text x="654" y="358" font-family="Arial" font-size="21" font-weight="700" fill="#102236">Retention queue</text>
+  <g font-family="Arial" font-size="15">
+    <rect x="654" y="391" width="373" height="42" rx="8" fill="#fff8ed"/>
+    <text x="674" y="418" fill="#102236">CUST-0074 · Medium risk · onboarding action</text>
+    <rect x="654" y="445" width="373" height="42" rx="8" fill="#fff1f2"/>
+    <text x="674" y="472" fill="#102236">CUST-0119 · High risk · support escalation</text>
+    <rect x="654" y="499" width="373" height="42" rx="8" fill="#eefaf6"/>
+    <text x="674" y="526" fill="#102236">CUST-0203 · Low risk · monitor engagement</text>
+  </g>
+</svg>

@@ -1,5 +1,7 @@
 # Real-Time Customer Insight & Churn Intelligence Platform
 
+![Customer Insight and Churn Intelligence project banner](assets/readme-hero.png)
+
 Interactive AI analytics project for customer-success teams. The platform turns customer interaction signals into churn-risk scores, value/risk segments and retention recommendations.
 
 ## Recruiter-Friendly Summary
